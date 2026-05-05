@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Toscas - Santa Fe, Argentina | Official Tourism Portal</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <span>Las Toscas</span>
+        </div>
+    </div>
+
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-leaf"></i>
+                <span>Las Toscas</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#attractions" class="nav-link">Attractions</a></li>
+                <li class="nav-item"><a href="#location" class="nav-link">Location</a></li>
+                <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-forest-stream-in-the-sunlight-529-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1 class="hero-title animate-slide-up">Welcome to Las Toscas</h1>
+            <p class="hero-subtitle animate-slide-up delay-1">Discover the Hidden Gem of Santa Fe, Argentina</p>
+            <div class="hero-buttons animate-slide-up delay-2">
+                <a href="#attractions" class="btn btn-primary">Explore Now</a>
+                <a href="#location" class="btn btn-secondary">View Map</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Las Toscas</h2>
+                <p>Discover the rich history and culture of this charming town</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>The Heart of Santa Fe Province</h3>
+                    <p>Las Toscas is a picturesque town located in the General Obligado Department of Santa Fe Province, Argentina. Situated along the majestic Paraná River, this hidden gem offers visitors a perfect blend of natural beauty, rich history, and authentic Argentine culture.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <h4>1,200+</h4>
+                            <p>Population</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>1890</h4>
+                            <p>Founded</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>150 km</h4>
+                            <p>From Rosario</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Las Toscas Landscape">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="attractions" class="attractions">
+        <div class="container">
+            <div class="section-header">
+                <h2>Main Attractions</h2>
+                <p>Experience the best of Las Toscas</p>
+            </div>
+            <div class="attractions-grid">
+                <div class="attraction-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Paraná River">
+                        <div class="card-overlay">
+                            <i class="fas fa-water"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Paraná River</h3>
+                        <p>Enjoy stunning river views, fishing, and boat tours along the majestic Paraná.</p>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Plaza Principal">
+                        <div class="card-overlay">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Main Square</h3>
+                        <p>The historic heart of Las Toscas with beautiful gardens and local gatherings.</p>
+                    </div>
+                </div>
+                <div class="attraction-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Local Farms">
+                        <div class="card-overlay">
+                            <i class="fas fa-tractor"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Rural Farms</h3>
+                        <p>Experience authentic Argentine countryside life and agricultural traditions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2>Location & Map</h2>
+                <p>Find your way to Las Toscas</p>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>How to Get Here</h3>
+                    <div class="location-details">
+                        <div class="detail-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Coordinates</h4>
+                                <p>28°21′00″S 59°17′00″O </p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-road"></i>
+                            <div>
+                                <h4>By Road</h4>
+                                <p>NR 11, between kilometers 890 and 891</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-ship"></i>
+                            <div>
+                                <h4>By River</h4>
+                                <p>Paraná River waterway access</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <div id="map"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Photo Gallery</h2>
+                <p>Beautiful moments captured in Las Toscas</p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel" id="mainCarousel">
+                    <div class="carousel-slide active">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Sunset over Paraná">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Town Square">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Rural Landscape">
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="River Activities">
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <button class="carousel-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="carousel-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Plan Your Visit</h2>
+                <p>Get in touch with Las Toscas Tourism</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Visit Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+54 3482 49-XXXX</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>turismo@lastoscas.gob.ar</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Best Time to Visit</h4>
+                            <p>April - November</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Las Toscas</h3>
+                    <p>Your gateway to authentic Santa Fe experiences.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#attractions">Attractions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Las Toscas Tourism. All rights reserved. | Santa Fe, Argentina</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
